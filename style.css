@@ -1,0 +1,45 @@
+/* Estilos generales */
+
+body{
+font-family: Arial, sans-serif;
+background-color:#fff7fb;
+}
+
+h2{
+color:#ff4fa3;
+font-weight:bold;
+}
+
+.product-card{
+transition:0.3s;
+margin-bottom:20px;
+}
+
+.product-card:hover{
+transform:scale(1.05);
+box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+.card img{
+height:250px;
+object-fit:cover;
+}
+
+footer{
+margin-top:50px;
+}
+
+.carousel img{
+height:500px;
+object-fit:cover;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.carousel img{
+height:250px;
+}
+
+}
